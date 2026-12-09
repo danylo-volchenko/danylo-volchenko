@@ -13,30 +13,11 @@ danylo-volchenko@github
 C,C++ software engineer
 
 I have a strong interest in Networking, Linux Kernel and Embedded development.
-Working on residential gateways software, including WiFi-7(MLO) drivers.
+Working on embedded networking software, including OS for datacenter switches, ASIC/FPGA firmware, previously on WiFi-7 drivers.
 
 Main languages: C, C++, ARM64 Assembly, Bash
 ```
-<hr>
-
-<open> 
-  <p align="left">
-    <p align="left">
-      <a href="https://github.com/danylo-volchenko/wlscan"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=danylo-volchenko&repo=wlscan&theme=react&&title_color=AFAAFFFF&hide_border=true&icon_color=F8D866&show_icons=true" alt="readme-typing-svg"></a>
-    <a href="https://github.com/danylo-volchenko/watchpoint-km"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=danylo-volchenko&repo=watchpoint-km&theme=react&title_color=AFAAFFFF&hide_border=true&icon_color=F8D866&show_icons=true" alt="readme-typing-svg"></a>
-          <a href="https://github.com/danylo-volchenko/prc.git"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=danylo-volchenko&repo=prc&theme=react&title_color=AFAAFFFF&hide_border=true&icon_color=F8D866&show_icons=true" alt="readme-typing-svg"></a>
-       <a href="https://github.com/danylo-volchenko/DNS-Proxy.git"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=danylo-volchenko&repo=DNS-Proxy&theme=react&&title_color=AFAAFFFF&hide_border=true&icon_color=F8D866&show_icons=true" alt="readme-typing-svg"></a>
-    <a href="https://github.com/danylo-volchenko/nixvi.git"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=danylo-volchenko&repo=nixvi&theme=react&title_color=AFAAFFFF&hide_border=true&icon_color=F8D866&show_icons=true" alt="readme-typing-svg"></a>
-    <a href="https://github.com/danylo-volchenko/FAT32-Emu.git"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=danylo-volchenko&repo=FAT32-Emu&theme=react&title_color=AFAAFFFF&hide_border=true&icon_color=F8D866&show_icons=true" alt="readme-typing-svg"></a>
-
-
-  <a href="https://github.com/danylo-volchenko?tab=repositories&sort=stargazers"><img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/></a>
-</details>
 ------
-
-
-
-
 
 <!--
 **danylo-volchenko/danylo-volchenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
